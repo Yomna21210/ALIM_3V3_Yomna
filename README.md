@@ -30,3 +30,6 @@ Yomna
 
 ### Status
 PCB design completed. Design-rule violations remain under review.
+
+## 3D PCB Visualization
+![3D PCB View](PCB_3D.png)
